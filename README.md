@@ -4,6 +4,8 @@
 
 XpertAdviceHub connects customers with verified experts across 25+ service categories (digital, home, legal, CA/tax, medical, education, travel). Customers post service requests, experts bid on them with Lead Coins, and payments are held in escrow and released by milestone. An AI assistant, XpertBot, helps every role in the platform.
 
+🔗 **Live demo:** [xpertadvicehub.vercel.app](https://xpertadvicehub.vercel.app)
+
 ![MERN](https://img.shields.io/badge/Stack-MERN-47A248) ![Express 5](https://img.shields.io/badge/Express-5-000000?logo=express) ![Socket.IO](https://img.shields.io/badge/Socket.IO-Redis_adapter-010101?logo=socketdotio) ![Razorpay](https://img.shields.io/badge/Payments-Razorpay-0C2451?logo=razorpay) ![Gemini](https://img.shields.io/badge/AI-Gemini_+_RAG-8E75B2?logo=googlegemini&logoColor=white)
 
 ## Roles
