@@ -69,15 +69,15 @@ Express 5 API (Render) ── Socket.IO ── Redis
 
 **Landing page**
 
-![XpertAdviceHub landing page](screenshots/home.webp)
+![XpertAdviceHub landing page](screenshots/Screenshot%20%28251%29.png)
 
 | Popular services | Customer dashboard |
 |---|---|
-| ![Popular services](screenshots/services.webp) | ![Customer dashboard](screenshots/customer-dashboard.webp) |
+| ![Popular services](screenshots/Screenshot%20%28253%29.png) | ![Customer dashboard](screenshots/Screenshot%20%28254%29.png) |
 
 | Expert profile builder | Admin CRM overview |
 |---|---|
-| ![Expert profile builder](screenshots/expert-profile.webp) | ![Admin CRM overview](screenshots/admin-crm.webp) |
+| ![Expert profile builder](screenshots/Screenshot%20%28255%29.png) | ![Admin CRM overview](screenshots/Screenshot%20%28252%29.png) |
 
 ## Author
 
