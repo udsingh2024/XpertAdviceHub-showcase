@@ -67,15 +67,17 @@ Express 5 API (Render) ── Socket.IO ── Redis
 
 ## Screenshots
 
-<!-- Add 4 to 6 screenshots to a /screenshots folder and link them here, one per dashboard. -->
+**Landing page**
 
-| Customer dashboard | Expert lead market |
-|---|---|
-| _coming soon_ | _coming soon_ |
+![XpertAdviceHub landing page](screenshots/home.webp)
 
-| Admin panel | XpertBot |
+| Popular services | Customer dashboard |
 |---|---|
-| _coming soon_ | _coming soon_ |
+| ![Popular services](screenshots/services.webp) | ![Customer dashboard](screenshots/customer-dashboard.webp) |
+
+| Expert profile builder | Admin CRM overview |
+|---|---|
+| ![Expert profile builder](screenshots/expert-profile.webp) | ![Admin CRM overview](screenshots/admin-crm.webp) |
 
 ## Author
 
